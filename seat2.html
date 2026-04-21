@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available seat 2</title>
+    <link rel="stylesheet" href="/seat2.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Movie Seat availability</h2>
+        <p>Cinepolis: P&M Mall, Patna | Thu, 24 Jul 2025 | 10:15 PM</p>
+        <div class="showtimes">
+            <button class="time-slot" data-time="04:40 PM">04:40 PM<br>LASER DOLBY 7.1</button>
+            <button class="time-slot" data-time="06:35 PM">06:35 PM<br>LASER DOLBY 7.1</button>
+            <button class="time-slot" data-time="07:05 PM">07:05 PM<br>LASER DOLBY 7.1</button>
+            <button class="time-slot" data-time="07:50 PM">07:50 PM<br>LASER DOLBY 7.1</button>
+            <button class="time-slot" data-time="09:45 PM">09:45 PM<br>LASER DOLBY 7.1</button>
+            <button class="time-slot" data-time="10:15 PM">10:15 PM<br>LASER DOLBY 7.1</button>
+            <button class="time-slot" data-time="10:40 PM">10:40 PM<br>LASER DOLBY 7.1</button>
+            <button class="time-slot" data-time="11:00 PM">11:00 PM<br>LASER DOLBY 7.1</button>
+        </div>
+
+        <div class="section">
+            <div class="people-select">
+                <label for="numPeople">Select Number of People: </label>
+                <select id="numPeople">
+                    <option value="0">-- Select --</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+
+            <h4>₹200 PREMIUM</h4>
+            <div class="seating-chart" id="premium">
+                <div class="row-labels">
+                    <div>R</div>
+                    <div>Q</div>
+                    <div>P</div>
+                    <div>O</div>
+                    <div>N</div>
+                    <div>M</div>
+                    <div>L</div>
+                    <div>K</div>
+                    <div>J</div>
+                    <div>I</div>
+                    <div>H</div>
+                    <div>G</div>
+                    <div>F</div>
+                    <div>E</div>
+                </div>
+                <div class="seats" id="premium-seats"></div>
+            </div>
+        </div>
+        <div class="section">
+            <h4>₹200 EXECUTIVE</h4>
+            <div class="seating-chart" id="executive">
+                <div class="row-labels">
+                    <div>D</div>
+                    <div>C</div>
+                    <div>B</div>
+                    <div>A</div>
+                </div>
+                <div class="seats" id="executive-seats"></div>
+            </div>
+        </div>
+        <div class="price">
+            <div class="total">
+                <span id="seat-count">0</span> Seat(s) Selected |
+                Total: ₹<span id="total-price">0</span>
+            </div>
+            <button type="submit" class="btn" onclick="openPopup()">Book Now</button>
+            <div class="popup" id="popup">
+                <h2>Thank you</h2>
+                <p>Your ticket is confirm</p>
+                <button type="button" onclick="closePopup()">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/seat2.js"></script>
+</body>
+
+</html>

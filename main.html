@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet">
+    <title>BookmyShow</title>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="nav-bar">
+        <div class="left">
+            <img src="/logo1.png">
+            <input type="text" placeholder="   🔍 search for Movies, Events, Sports and Activities ">
+        </div>
+        <div class="right">
+            <div class="dropdown">
+                <select id="State">
+                    <option value="0">Select State</option>
+                    <option value="1">Bihar</option>
+                    <option value="2">Bengal</option>
+                    <option value="3">Delhi</option>
+                    <option value="4">Gujarat</option>
+                    <option value="5">Chennai</option>
+                    <option value="6">Bangalore</option>
+                    <option value="7">Assam</option>
+                    <option value="8">Keral</option>
+                    <option value="9">Goa</option>
+                    <option value="10">Bombay</option>
+                </select>
+            </div>
+            <div class="Sign">
+                <button>Sign In</button>
+            </div>
+        </div>
+    </nav>
+
+    <nav class="navbar">
+        <div class="lef">
+            <a href="#">Movies</a>
+            <a href="#">Stream</a>
+            <a href="#">Events</a>
+            <a href="#">Plays</a>
+            <a href="#">Sports</a>
+            <a href="#">Activities</a>
+        </div>
+        <div class="righ">
+            <a href="#">ListYourShow</a>
+            <a href="#">Corporates</a>
+            <a href="#">Offers</a>
+            <a href="#">GiftCard</a>
+        </div>
+    </nav>
+
+    <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="/dabbang.jpeg" class="d-block w-100" alt="Dabbang">
+            </div>
+            <div class="carousel-item">
+                <img src="/kick.jpeg" class="d-block w-100" alt="Tiger">
+            </div>
+            <div class="carousel-item">
+                <img src="/tiger.jpeg" class="d-block w-100" alt="Kick">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+
+    <div class="container">
+        <h4>Recommended Movies</h4>
+
+        <div class="row row-cols-1 row-cols-md-5 g-3">
+            <div class="col">
+                <div class="card clickable-card" data-link="seat2.html">
+                    <img src="/Hum dil de chuke.jpg">
+                    <div class="card-body">
+                        <p> ★ 8.5/10 100k votes.</p>
+                    </div>
+                </div>
+                <h5 class="Movie-name">Hum dil de chuke sanam</h5>
+                <p>Romantic</p>
+            </div>
+
+            <div class="col">
+                <div class="card clickable-card" data-link="seat.html">
+                    <img src="/sultan.jpg">
+                    <div class="card-body">
+                        <p> ★ 8.5/10 100k votes.</p>
+                    </div>
+                </div>
+                <h5 class="Movie-name">sultan</h5>
+                <p>Romantic/Action</p>
+            </div>
+
+            <div class="col">
+                <div class="card clickable-card" data-link="seat2.html">
+                    <img src="/Tubelight.jpg">
+                    <div class="card-body">
+                        <p> ★ 8.5/10 100k votes.</p>
+                    </div>
+                </div>
+                <h5 class="Movie-name">Tube light</h5>
+                <p>Social</p>
+            </div>
+
+            <div class="col">
+                <div class="card clickable-card" data-link="seat.html">
+                    <img src="/Tiger3.jpg">
+                    <div class="card-body">
+                        <p> ★ 8.5/10 100k votes.</p>
+                    </div>
+                </div>
+                <h5 class="Movie-name">Tiger</h5>
+                <p>Romantic/Action</p>
+            </div>
+
+            <div class="col">
+                <div class="card clickable-card" data-link="seat.html">
+                    <img src="/Sikandar.webp">
+                    <div class="card-body">
+                        <p> ★ 8.5/10 100k votes.</p>
+                    </div>
+                </div>
+                <h5 class="Movie-name">Sikandar</h5>
+                <p>Romantic/Social</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="banner">
+        <img src="/bannner3.png">
+    </div>
+
+    <script src="/action.js"></script>
+</body>
+
+</html>
